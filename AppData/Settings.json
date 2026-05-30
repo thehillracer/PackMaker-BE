@@ -1,0 +1,7 @@
+{
+    "extension_splashes": true,
+    "extension_sounds": true,
+    "undo_hotkey": "Control-z",
+    "redo_hotkey": "Control-y",
+    "theme": "dark"
+}
